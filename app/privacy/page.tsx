@@ -1,0 +1,1 @@
+export default function Privacy(){return (<div className='container-p py-10'><h1 className='text-3xl font-semibold'>Privacy Policy</h1><p className='text-white/70 mt-4'>Your privacy matters. This is a placeholder.</p></div>);}

@@ -1,0 +1,1 @@
+export default function Terms(){return (<div className='container-p py-10'><h1 className='text-3xl font-semibold'>Terms of Service</h1><p className='text-white/70 mt-4'>These are placeholder terms.</p></div>);}
